@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AYGS Sport & Oto Shoes - Zapatería en Barquisimeto: deportivos, tacones, mocasines, botas y sandalias.">
+  <title>AYGS Sport &amp; Oto Shoes | Zapatería</title>
+  <link rel="icon" href="logo.png">
+  <script>try { if (localStorage.getItem("tema") === "dark") document.documentElement.dataset.tema = "dark"; } catch (e) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Silueta de zapato (se muestra solo si falta la foto de un modelo) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="zapato" viewBox="0 0 240 140">
+      <path d="M18 96C18 84 26 80 40 78L70 74C84 58 96 44 112 40C122 38 130 44 136 52C146 66 166 70 188 76C210 82 224 90 224 100V106C224 112 218 116 212 116H30C22 116 18 112 18 106Z" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M18 104H224M118 52l14 10M110 60l14 10M102 68l14 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <!-- ===== FRANJA SUPERIOR: LOGO + MENÚ ===== -->
+  <header class="cabecera" id="cabecera">
+    <a href="#inicio" class="logo">
+      <img class="logo-img" src="logo.png" alt="Logo AYGS Sport &amp; Oto Shoes">
+      <span class="logo-texto">AYGS <strong>Sport</strong><small>&amp; Oto Shoes</small></span>
+    </a>
+    <div class="derecha">
+      <button class="tema" id="botonTema" type="button" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <mask id="mascaraLuna"><rect x="-4" y="-4" width="32" height="32" fill="#fff"/><circle class="recorte" cx="28" cy="3" r="7" fill="#000"/></mask>
+          <circle class="nucleo" cx="12" cy="12" r="5" mask="url(#mascaraLuna)"/>
+          <g class="rayos"><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g>
+          <path class="estrella" d="M19 3l.7 1.8L21.5 5.5l-1.8.7L19 8l-.7-1.8-1.8-.7 1.8-.7z"/>
+          <path class="estrella" d="M5 14l.5 1.3L6.8 15.8l-1.3.5L5 17.6l-.5-1.3-1.3-.5 1.3-.5z"/>
+        </svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Menú principal">
+        <a href="#inicio" class="menu-enlace">Inicio</a>
+        <a href="#catalogo" class="menu-enlace">Catálogo</a>
+        <a href="#contacto" class="menu-enlace">Contactos</a>
+      </nav>
+      <button class="hamburguesa" id="botonMenu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== PORTADA ===== -->
+  <section class="portada" id="inicio">
+
+    <div class="portada-texto revelar">
+      <h1>Camina con estilo</h1>
+      <p>Calzado cómodo, moderno y de calidad para cada paso de tu vida.</p>
+      <div class="portada-botones">
+        <a href="#catalogo" class="boton">Ver catálogo</a>
+        <a href="#contacto" class="boton boton-secundario">Contáctanos</a>
+      </div>
+    </div>
+
+    <div class="portada-visual revelar">
+      <div class="circulo">
+        <img class="zapato-flotante" src="logo.png" alt="AYGS Sport &amp; Oto Shoes">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATÁLOGO: ELIGE UNA SECCIÓN ===== -->
+  <section class="catalogo" id="catalogo">
+    <div class="catalogo-encabezado revelar">
+      <span class="sobretitulo">Catálogo</span>
+      <h2>Nuestra colección</h2>
+      <p>Elige una sección y descubre todos los modelos.</p>
+    </div>
+
+    <div class="categorias">
+      <a class="categoria revelar" href="#deportivos">
+        <img src="zapato-3.jpg" alt="Zapatos deportivos" onerror="this.remove()">
+        <div class="categoria-info">
+          <span class="categoria-num">01</span>
+          <h3>Deportivos</h3>
+          <p><span data-cuenta="deportivos">0</span> modelos</p>
+          <span class="categoria-ir">Ver sección <i aria-hidden="true">&rarr;</i></span>
+        </div>
+      </a>
+      <a class="categoria revelar" href="#casuales">
+        <img src="samba.jfif" alt="Zapatos casuales" onerror="this.remove()">
+        <div class="categoria-info">
+          <span class="categoria-num">02</span>
+          <h3>Casuales</h3>
+          <p><span data-cuenta="casuales">0</span> modelos</p>
+          <span class="categoria-ir">Ver sección <i aria-hidden="true">&rarr;</i></span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== DEPORTIVOS ===== -->
+  <section class="cat" id="deportivos" data-categoria="deportivos" aria-label="Deportivos">
+    <div class="cat-encabezado">
+      <a class="volver" href="#catalogo">&larr; Catálogo</a>
+      <div class="cat-titulo">
+        <span class="sobretitulo">Catálogo · 01</span>
+        <h2>Deportivos</h2>
+      </div>
+      <nav class="cat-tabs" aria-label="Categorías">
+        <a href="#deportivos" class="activo" aria-current="true">Deportivos</a>
+        <a href="#casuales">Casuales</a>
+      </nav>
+    </div>
+
+    <div class="carrusel">
+      <div class="carrusel-ventana"><div class="carrusel-pista"></div></div>
+      <button class="flecha flecha-izq" type="button" aria-label="Zapato anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="flecha flecha-der" type="button" aria-label="Zapato siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="carrusel-pie">
+        <div class="puntos"></div>
+        <div class="contador"><span class="actual">01</span> / <span class="total">00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CASUALES ===== -->
+  <section class="cat" id="casuales" data-categoria="casuales" aria-label="Casuales">
+    <div class="cat-encabezado">
+      <a class="volver" href="#catalogo">&larr; Catálogo</a>
+      <div class="cat-titulo">
+        <span class="sobretitulo">Catálogo · 02</span>
+        <h2>Casuales</h2>
+      </div>
+      <nav class="cat-tabs" aria-label="Categorías">
+        <a href="#casuales" class="activo" aria-current="true">Casuales</a>
+        <a href="#deportivos">Deportivos</a>
+      </nav>
+    </div>
+
+    <div class="carrusel">
+      <div class="carrusel-ventana"><div class="carrusel-pista"></div></div>
+      <button class="flecha flecha-izq" type="button" aria-label="Zapato anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="flecha flecha-der" type="button" aria-label="Zapato siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="carrusel-pie">
+        <div class="puntos"></div>
+        <div class="contador"><span class="actual">01</span> / <span class="total">00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <footer class="contacto" id="contacto">
+    <div class="contacto-contenido revelar">
+      <span class="sobretitulo">Contacto</span>
+      <h2>¿Te gustó algún modelo?</h2>
+      <p>Escríbenos y te ayudamos a encontrar tu talla.</p>
+
+      <div class="redes">
+        <a href="https://instagram.com/aygsport_otoshoes" target="_blank" rel="noopener" class="red instagram">
+          <span class="icono-ig"></span>
+          <span>@aygsport_otoshoes</span>
+        </a>
+        <!-- El número de WhatsApp se cambia en script.js (constante WHATSAPP, al inicio) -->
+        <a href="#" data-whatsapp="Hola, quiero información sobre sus zapatos" target="_blank" class="red whatsapp">
+          <span class="icono-wa">📞</span>
+          <span>Escríbenos por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="info-tienda revelar">
+      <div class="info-caja">
+        <span class="info-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+        <div class="info-texto">
+          <span class="info-titulo">Ubicación</span>
+          <p>Av. 20 con carreras 29 y 30<br>CC Barquisimeto 3, Local 155<br>Barquisimeto</p>
+          <a class="info-enlace" href="https://www.google.com/maps/search/?api=1&amp;query=CC+Barquisimeto+3+Av+20+Barquisimeto" target="_blank" rel="noopener">Ver en el mapa &rarr;</a>
+        </div>
+      </div>
+      <div class="info-caja">
+        <span class="info-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+        <div class="info-texto">
+          <span class="info-titulo">Teléfonos</span>
+          <a class="info-telefono" href="tel:+584120741409">0412-0741409</a>
+          <a class="info-telefono" href="tel:+584245155642">0424-5155642</a>
+        </div>
+      </div>
+    </div>
+    <p class="derechos">© <span id="anio">2026</span> AYGS Sport &amp; Oto Shoes — Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
